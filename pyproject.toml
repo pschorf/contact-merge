@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contact-merge"
+version = "0.1.0"
+description = "Interactive deduplication for Nextcloud contacts via CardDAV"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31",
+    "vobject>=0.9.7",
+    "phonenumbers>=8.13",
+    "rapidfuzz>=3.6",
+    "rich>=13.7",
+    "click>=8.1",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+cm = "contact_merge.cli:cli"
+
+[tool.setuptools.packages.find]
+include = ["contact_merge*"]

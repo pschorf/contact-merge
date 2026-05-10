@@ -1,0 +1,8 @@
+.env
+.venv/
+backup/
+state/
+.claude/
+__pycache__/
+*.egg-info/
+*.pyc
